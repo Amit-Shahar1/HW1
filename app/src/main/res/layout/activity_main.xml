@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/main_FAB_left"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="@dimen/default_margin"
+        android:layout_marginHorizontal="@dimen/default_margin"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_heart0"
+                android:layout_width="@dimen/heart_dimens"
+                android:layout_height="@dimen/heart_dimens"
+                app:srcCompat="@drawable/heart" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_heart1"
+                android:layout_width="@dimen/heart_dimens"
+                android:layout_height="@dimen/heart_dimens"
+                android:layout_marginHorizontal="@dimen/default_margin"
+                app:srcCompat="@drawable/heart" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_heart2"
+                android:layout_width="@dimen/heart_dimens"
+                android:layout_height="@dimen/heart_dimens"
+                app:srcCompat="@drawable/heart" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="@dimen/logo_width"
+                android:layout_height="@dimen/heart_dimens"
+                app:srcCompat="@drawable/afeka_logo" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_0_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_0_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_0_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_1_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_1_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_1_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_2_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_2_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_2_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_3_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_3_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_3_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_4_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_4_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_4_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_5_0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_5_1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_obstacle_5_2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/exam" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/floor">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_student0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/student" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_student1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/student" />
+
+            <View
+                android:layout_width="@dimen/lane_line_width"
+                android:layout_height="match_parent"
+                android:background="@color/afeka_green" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_student2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="@dimen/default_margin"
+                app:srcCompat="@drawable/student" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/main_FAB_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="@dimen/fab_margin"
+        android:layout_marginBottom="@dimen/fab_margin_bottom"
+        android:backgroundTint="@color/afeka_green"
+        android:clickable="true"
+        android:text="@string/left"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        app:icon="@drawable/arrow_left"
+        app:iconGravity="start"
+        app:iconTint="@color/white" />
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/main_FAB_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="@dimen/fab_margin"
+        android:layout_marginBottom="@dimen/fab_margin_bottom"
+        android:backgroundTint="@color/afeka_green"
+        android:clickable="true"
+        android:text="@string/right"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        app:icon="@drawable/arrow_right"
+        app:iconGravity="start"
+        app:iconTint="@color/white" />
+
+</RelativeLayout>

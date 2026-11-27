@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HW1</string>
+    <string name="left">שמאלה</string>
+    <string name="right">ימינה</string>
+    <string name="crash">נתפסת במבחן!</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="100dp"
+    android:viewportWidth="60"
+    android:viewportHeight="100">
+
+    <!-- legs -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M19,64H28V90H19ZM32,64H41V90H32Z" />
+    <!-- shoes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M15,90H28V97H15ZM32,90H45V97H32Z" />
+    <!-- arms -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M8,38H15V62H8ZM45,38H52V62H45Z" />
+    <!-- shirt -->
+    <path
+        android:fillColor="#1BBF73"
+        android:pathData="M15,36H45V66H15Z" />
+    <!-- backpack straps -->
+    <path
+        android:fillColor="#343A40"
+        android:pathData="M19,36H24V60H19ZM36,36H41V60H36Z" />
+    <!-- head -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M15,21A15,15 0,1 0,45 21A15,15 0,1 0,15 21Z" />
+    <!-- hair -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M15,21A15,15 0,0 1,45 21Q30,11 15,21Z" />
+    <!-- eyes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M22,21H26V25H22ZM34,21H38V25H34Z" />
+</vector>
