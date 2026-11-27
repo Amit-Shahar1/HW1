@@ -15,6 +15,7 @@
         android:layout_alignParentTop="true"
         android:layout_marginBottom="@dimen/default_margin"
         android:layout_marginHorizontal="@dimen/default_margin"
+        android:layoutDirection="ltr"
         android:orientation="vertical">
 
         <androidx.appcompat.widget.LinearLayoutCompat
